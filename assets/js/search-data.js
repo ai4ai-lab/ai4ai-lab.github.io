@@ -58,6 +58,9 @@ ninja.data = [{
           section: "News",},{id: "news-a-student-team-supervised-by-sonali-reached-the-global-top-10-of-the-silicon-labs-iot-challenge-2026-the-highest-placed-uk-team-with-arterialage-a-wearable-prototype-for-earlier-detection-of-heart-failure-the-team-pitched-in-the-final-in-hanoi-congratulations-to-pranav-sharma-abhi-kapoor-krish-thakrar-anjali-ketan-and-joshika-manikandan-read-pranav-s-story-on-imperial-news",
           title: 'A student team supervised by Sonali reached the global top 10 of the...',
           description: "",
+          section: "News",},{id: "news-our-paper-continual-learning-without-continual-training-by-nikita-narayanan-ritam-majumdar-and-sonali-parbhoo-was-accepted-at-iclr-2027",
+          title: 'Our paper Continual Learning without Continual Training by Nikita Narayanan, Ritam Majumdar and...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
