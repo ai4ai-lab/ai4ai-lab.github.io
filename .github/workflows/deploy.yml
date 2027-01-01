@@ -73,7 +73,7 @@ concurrency:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # pinned: Ruby 3.3.5 is not available on newer runner images
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
